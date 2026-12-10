@@ -166,8 +166,8 @@ class TestFLSPP(unittest.TestCase):
         n_rep = 20
         for dataset, k, skip, lower_bound, upper_bound in [
             ("pr91.txt", 50, 1, 9.45e8, 9.7e8),
-            ("rectangles.txt", 36, 0, 1.4583, 1.4584)#,
-            #("phy_test_features.dat", 100, 0, 7.17e8, 7.5e8),
+            ("rectangles.txt", 36, 0, 1.4583, 1.4584),  # ,
+            # ("phy_test_features.dat", 100, 0, 7.17e8, 7.5e8),
         ]:
             with open(f"datasets/{dataset}") as f:
                 data = [list(map(float, line.split())) for line in f.readlines()[skip:]]
