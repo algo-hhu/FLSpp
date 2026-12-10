@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "flspp"
-version = "0.1.12"
+version = "0.1.13"
 description = "Implementation of the FLS++ algorithm for K-Means clustering."
 authors = [
     "Lukas Drexler <lukas.drexler@hhu.de>",
